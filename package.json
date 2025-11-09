@@ -1,0 +1,20 @@
+{
+  "name": "exemplo-rabbitmq",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "fila:produtor": "node --loader ts-node/esm src/fila/produtor.ts",
+    "fila:consumidor": "node --loader ts-node/esm src/fila/consumidor.ts",
+    "topico:produtor": "node --loader ts-node/esm src/topico/produtor.ts",
+    "topico:consumidor": "node --loader ts-node/esm src/topico/consumidor.ts"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.9",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@types/amqplib": "^0.10.8",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
